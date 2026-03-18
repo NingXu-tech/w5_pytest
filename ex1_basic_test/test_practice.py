@@ -1,4 +1,4 @@
-from w5_test.ex1_basic_test.practice import is_even,sqrt_nonnegative,add,reciprocal
+from practice import is_even,sqrt_nonnegative,add,reciprocal
 from pytest import raises,approx
 from numpy import array
 from numpy.testing import assert_allclose

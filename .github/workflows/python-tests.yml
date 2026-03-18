@@ -25,5 +25,4 @@ jobs:
 
       - name: Run tests
         run: |
-          cd ex1_basic_test
           pytest
